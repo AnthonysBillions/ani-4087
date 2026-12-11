@@ -3,7 +3,9 @@
 int main() {
     long long limite, positionX, positionZ;
     int nombreImages;
-    if (!(std::cin >> limite >> positionX >> positionZ >> nombreImages)) return 0;
+    if (!(std::cin >> limite >> positionX >> positionZ >> nombreImages)) {
+        return 0;
+    }
 
     bool etaitTenue = false;
     bool viseeValide = false;
@@ -24,8 +26,11 @@ int main() {
                            && -limite <= viseeZ && viseeZ <= limite;
             }
             std::cout << i << " VISE ";
-            if (viseeValide) std::cout << viseeX << ' ' << viseeZ << '\n';
-            else std::cout << "HORS\n";
+            if (viseeValide) {
+                std::cout << viseeX << ' ' << viseeZ << '\n';
+            } else {
+                std::cout << "HORS\n";
+            }
         } else if (etaitTenue) {
             if (viseeValide) {
                 positionX = viseeX;

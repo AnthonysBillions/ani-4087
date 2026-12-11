@@ -4,7 +4,9 @@
 int main() {
     long long vitesse;
     int zoneMorte, nombreImages;
-    if (!(std::cin >> vitesse >> zoneMorte >> nombreImages)) return 0;
+    if (!(std::cin >> vitesse >> zoneMorte >> nombreImages)) {
+        return 0;
+    }
     if (nombreImages == 0) {
         std::cout << "AUCUNE IMAGE\n";
         return 0;

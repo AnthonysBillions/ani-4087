@@ -4,7 +4,9 @@
 int main() {
     int seuil, nombreImages;
     long long angle;
-    if (!(std::cin >> seuil >> angle >> nombreImages)) return 0;
+    if (!(std::cin >> seuil >> angle >> nombreImages)) {
+        return 0;
+    }
     if (nombreImages == 0) {
         std::cout << "AUCUNE IMAGE\n";
         return 0;
@@ -17,7 +19,9 @@ int main() {
         int axe;
         std::cin >> axe;
         const int amplitude = std::abs(axe);
-        if (amplitude > seuil) ++sansArmement;
+        if (amplitude > seuil) {
+            ++sansArmement;
+        }
 
         long long pivot = 0;
         if (!arme && amplitude > seuil) {
@@ -27,7 +31,9 @@ int main() {
             arme = false;
         }
 
-        if (pivot != 0) ++crans;
+        if (pivot != 0) {
+            ++crans;
+        }
         lacet = ((lacet + pivot % 360) % 360 + 360) % 360;
         std::cout << i << ' ' << pivot << ' ' << lacet << '\n';
     }

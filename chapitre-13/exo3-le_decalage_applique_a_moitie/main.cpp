@@ -4,7 +4,9 @@
 
 int main() {
     int nombrePas;
-    if (!(std::cin >> nombrePas)) return 0;
+    if (!(std::cin >> nombrePas)) {
+        return 0;
+    }
 
     long long ox = 0, oz = 0;
     for (int i = 0; i < nombrePas; ++i) {
@@ -38,10 +40,16 @@ int main() {
         const long long justeZ = (type == 'S' ? z + oz : z) - cameraZ;
         std::cout << nom << " JUSTE " << justeX << ' ' << relatifY << ' ' << justeZ
                   << " MOITIE " << moitieX << ' ' << relatifY << ' ' << moitieZ << '\n';
-        if (justeX != moitieX || justeZ != moitieZ) decroches.push_back(nom);
+        if (justeX != moitieX || justeZ != moitieZ) {
+            decroches.push_back(nom);
+        }
     }
     std::cout << "DECROCHES";
-    if (decroches.empty()) std::cout << " AUCUN";
-    for (const auto& nom : decroches) std::cout << ' ' << nom;
+    if (decroches.empty()) {
+        std::cout << " AUCUN";
+    }
+    for (const auto& nom : decroches) {
+        std::cout << ' ' << nom;
+    }
     std::cout << '\n';
 }

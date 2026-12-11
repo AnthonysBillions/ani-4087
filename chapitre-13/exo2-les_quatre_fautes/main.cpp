@@ -5,7 +5,9 @@
 int main() {
     long long vitesse;
     int nombrePoses;
-    if (!(std::cin >> vitesse >> nombrePoses)) return 0;
+    if (!(std::cin >> vitesse >> nombrePoses)) {
+        return 0;
+    }
     if (nombrePoses == 0) {
         std::cout << "AUCUNE POSE\n";
         return 0;
@@ -24,8 +26,10 @@ int main() {
         const double norme = std::sqrt(fx * fx + fz * fz);
         const long long vy = std::llround(vitesse * std::sin(tangage * radiansParDegre));
         const long long h = std::llround(vitesse * norme);
-        const long long ly = std::llround(vitesse * std::sin(roulis * radiansParDegre) * horizontal);
-        const std::array<bool, etiquettes.size()> symptomes{vy < 0, vy > 0, h < vitesse, ly != 0, norme <= 0.0001};
+        const long long ly =
+            std::llround(vitesse * std::sin(roulis * radiansParDegre) * horizontal);
+        const std::array<bool, etiquettes.size()> symptomes{
+            vy < 0, vy > 0, h < vitesse, ly != 0, norme <= 0.0001};
 
         std::cout << i << ' ' << vy << ' ' << h << ' ' << ly;
         bool aucune = true;
@@ -36,12 +40,16 @@ int main() {
                 aucune = false;
             }
         }
-        if (aucune) std::cout << " AUCUNE";
+        if (aucune) {
+            std::cout << " AUCUNE";
+        }
         std::cout << '\n';
     }
 
     for (std::size_t j = 0; j < etiquettes.size(); ++j) {
-        if (j != 0) std::cout << ' ';
+        if (j != 0) {
+            std::cout << ' ';
+        }
         std::cout << etiquettes[j] << ' ' << comptes[j];
     }
     std::cout << '\n';

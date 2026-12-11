@@ -11,34 +11,54 @@ struct Reglage {
 };
 
 bool entierDansLesBornes(const std::string& texte, int minimum, int maximum) {
-    if (texte.empty()) return false;
+    if (texte.empty()) {
+        return false;
+    }
     int nombre = 0;
     for (char chiffre : texte) {
-        if (chiffre < '0' || chiffre > '9') return false;
+        if (chiffre < '0' || chiffre > '9') {
+            return false;
+        }
         nombre = 10 * nombre + chiffre - '0';
-        if (nombre > maximum) return false;
+        if (nombre > maximum) {
+            return false;
+        }
     }
     return nombre >= minimum;
 }
 
 bool accepte(const std::string& cle, const std::string& valeur) {
-    if (cle == "deplacement") return valeur == "teleportation" || valeur == "continu";
-    if (cle == "rotation") return valeur == "crans" || valeur == "continue";
-    if (cle == "angle") return entierDansLesBornes(valeur, 15, 90);
-    if (cle == "vitesse") return entierDansLesBornes(valeur, 1000, 3000);
+    if (cle == "deplacement") {
+        return valeur == "teleportation" || valeur == "continu";
+    }
+    if (cle == "rotation") {
+        return valeur == "crans" || valeur == "continue";
+    }
+    if (cle == "angle") {
+        return entierDansLesBornes(valeur, 15, 90);
+    }
+    if (cle == "vitesse") {
+        return entierDansLesBornes(valeur, 1000, 3000);
+    }
     return valeur == "aucun" || valeur == "leger" || valeur == "modere" || valeur == "fort";
 }
 
 void afficherListe(const char* etiquette, const std::vector<std::string>& liste, const char* vide) {
     std::cout << etiquette;
-    if (liste.empty()) std::cout << ' ' << vide;
-    for (const auto& cle : liste) std::cout << ' ' << cle;
+    if (liste.empty()) {
+        std::cout << ' ' << vide;
+    }
+    for (const auto& cle : liste) {
+        std::cout << ' ' << cle;
+    }
     std::cout << '\n';
 }
 
 int main() {
     int nombre;
-    if (!(std::cin >> nombre)) return 0;
+    if (!(std::cin >> nombre)) {
+        return 0;
+    }
     std::array<Reglage, 5> reglages{{{"deplacement", "teleportation"}, {"rotation", "crans"},
         {"angle", "30"}, {"vignettage", "modere"}, {"vitesse", "2500"}}};
     std::vector<std::string> refuses, inconnues;
@@ -59,7 +79,8 @@ int main() {
     }
 
     for (const auto& reglage : reglages) {
-        std::cout << reglage.cle << ' ' << reglage.valeur << (reglage.choisi ? " CHOISI\n" : " DEFAUT\n");
+        std::cout << reglage.cle << ' ' << reglage.valeur
+                  << (reglage.choisi ? " CHOISI\n" : " DEFAUT\n");
     }
     std::cout << "acceleration aucune FIXE\nvertical jamais FIXE\n";
     afficherListe("REFUSES", refuses, "AUCUN");

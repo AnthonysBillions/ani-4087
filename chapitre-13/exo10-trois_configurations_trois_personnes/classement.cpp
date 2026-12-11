@@ -7,7 +7,9 @@
 
 int main() {
     int nombrePersonnes, nombreConfigurations;
-    if (!(std::cin >> nombrePersonnes >> nombreConfigurations)) return 0;
+    if (!(std::cin >> nombrePersonnes >> nombreConfigurations)) {
+        return 0;
+    }
     if (nombrePersonnes == 0) {
         std::cout << "AUCUNE PERSONNE\n";
         return 0;
@@ -20,7 +22,8 @@ int main() {
         indices.emplace(configurations[i], i);
     }
 
-    std::vector<long long> sommesConfigurations(nombreConfigurations), sommesPassages(nombreConfigurations);
+    std::vector<long long> sommesConfigurations(nombreConfigurations);
+    std::vector<long long> sommesPassages(nombreConfigurations);
     std::vector<int> reference;
     bool identiques = true;
     bool premierPartout = nombreConfigurations >= 1;
@@ -45,7 +48,9 @@ int main() {
             [&](int a, int b) { return notes[a] > notes[b]; });
 
         std::cout << personne;
-        for (int index : classement) std::cout << ' ' << configurations[index];
+        for (int index : classement) {
+            std::cout << ' ' << configurations[index];
+        }
         std::cout << '\n';
 
         if (i == 0) {
@@ -59,11 +64,14 @@ int main() {
 
     std::cout << "IDENTIQUES " << (identiques ? "OUI" : "NON") << '\n';
     for (int i = 0; i < nombreConfigurations; ++i) {
-        std::cout << "MOYENNE " << configurations[i] << ' ' << sommesConfigurations[i] * 10 / nombrePersonnes << '\n';
+        std::cout << "MOYENNE " << configurations[i] << ' '
+                  << sommesConfigurations[i] * 10 / nombrePersonnes << '\n';
     }
     for (int i = 0; i < nombreConfigurations; ++i) {
         std::cout << "PASSAGE " << i + 1 << ' ' << sommesPassages[i] * 10 / nombrePersonnes << '\n';
     }
-    std::cout << "PREMIER_PARTOUT " << (premierPartout ? configurations[reference[0]] : "AUCUNE") << '\n';
-    std::cout << "SECOND_PARTOUT " << (secondPartout ? configurations[reference[1]] : "AUCUNE") << '\n';
+    std::cout << "PREMIER_PARTOUT "
+              << (premierPartout ? configurations[reference[0]] : "AUCUNE") << '\n';
+    std::cout << "SECOND_PARTOUT "
+              << (secondPartout ? configurations[reference[1]] : "AUCUNE") << '\n';
 }
