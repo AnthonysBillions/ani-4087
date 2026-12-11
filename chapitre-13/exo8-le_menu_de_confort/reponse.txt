@@ -1,0 +1,5 @@
+Mes libellés : « Avancer d’un coup jusqu’au point choisi, ou avancer sans interruption ». « Tourner par petits sauts, ou tourner sans interruption ». « Assombrir plus ou moins les bords de l’image quand tu avances ». « Choisir à quelle vitesse tu avances ».
+
+Le lecteur : Lecture simulée, à confirmer avec une personne qui n’a jamais porté de casque VR. Dans cette simulation, le lecteur comprend qu’il peut choisir entre rejoindre immédiatement un point et avancer tout le long du trajet. Il distingue aussi les petits changements de direction du virage continu, et comprend qu’assombrir les bords laisse le centre de l’image visible.
+
+Pourquoi avant : Une personne qui a besoin de ces réglages doit pouvoir les choisir avant le premier déplacement. En cas de gêne, chercher le menu lui demanderait de continuer à regarder la scène pendant qu’elle essaie de trouver comment arrêter ou modifier le mouvement.

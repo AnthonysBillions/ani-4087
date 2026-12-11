@@ -1,0 +1,5 @@
+Les classements : Awa préfère continu, tandis que Bello et Chen préfèrent sauts. Leurs classements diffèrent et aucune configuration n’arrive première chez tout le monde. Cet échantillon de trois personnes illustre des préférences différentes.
+
+Le compromis : La configuration melange est deuxième chez les trois personnes. Elle représente un choix intermédiaire acceptable pour chacun dans cet exemple, tandis que chacun préfère une autre configuration. Ce résultat justifie de proposer plusieurs modes.
+
+L'ordre des essais : Les moyennes diminuent de 8,0 à 5,6 puis à 5,0 sur les trois rangs de passage. La fatigue ou l’accumulation de gêne peut pénaliser les derniers essais, et les préférences individuelles peuvent aussi expliquer une partie de l’écart. Pour mieux comparer les configurations, répartir équitablement plusieurs ordres de passage et laisser des pauses de durée comparable entre les essais.

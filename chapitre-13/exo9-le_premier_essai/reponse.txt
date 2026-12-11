@@ -1,0 +1,5 @@
+Le moment d'arrêt : Il fallait arrêter à 150 secondes, au premier signe observé, le silence. Attendre la pâleur à 190 secondes aurait laissé passer 40 secondes de plus. Le journal va jusqu’à 300 secondes, soit 150 secondes après l’arrêt indiqué par le premier signe.
+
+La cause probable : Avant le silence, la personne avait enchaîné 15 secondes d’accélération entre 60 et 75 secondes et 35 secondes de rotation entre 75 et 110 secondes. Le conflit cumulé dans des segments de risque fort ou très fort totalise 50 secondes. La gêne peut se manifester après cette exposition, alors même que le déplacement est revenu à vitesse constante.
+
+Les trois questions : « Comment te sens-tu maintenant ? » « Qu’est-ce qui t’a gêné pendant l’essai ? » « À quel moment précis as-tu commencé à ressentir cette gêne, et que faisais-tu à cet instant ? » La troisième donne l’information exploitable pour repérer le passage dans le journal et ajuster le déplacement correspondant.
