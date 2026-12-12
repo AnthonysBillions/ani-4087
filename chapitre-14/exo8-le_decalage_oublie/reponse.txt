@@ -1,0 +1,5 @@
+Ce qu'on entend : À l’image 4, SANS situe encore la source sur l’axe à 3 m. Avec le décalage, le visiteur l’a dépassée et elle se trouve à 1 m derrière lui. À l’image 5, SANS la situe à droite à 3,001 m, alors qu’elle devrait être à gauche à 1,004 m. À l’image 6, SANS la situe à gauche à 3 m, alors qu’elle devrait être à droite à 1,414 m. La rotation est bien suivie, mais les distances et les côtés sont calculés depuis le mauvais endroit.
+
+La correction : `const Point auditeurAvec = tete + decalage;` pose la position de l’auditeur avec le même décalage accumulé que la caméra.
+
+Pourquoi personne ne le signale : La position suivie seule est une coordonnée valide. Le moteur audio calcule normalement ses distances et ses côtés à partir de la position reçue. Il ignore la transformation utilisée pour l’image, donc rien ne lui permet de détecter l’incohérence entre ce que le visiteur voit et ce qu’il entend.

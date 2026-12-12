@@ -1,0 +1,5 @@
+La carte du lieu : Je garderais un ancrage au monde, par exemple sur un mur à l’entrée. La carte reste au même endroit et garde la même relation avec le lieu qu’elle décrit. Le visiteur peut s’en approcher pour la lire et reprendre sa visite sans transporter la carte dans son champ de vision.
+
+Le corps : À l’image 2, le panneau du corps reste en (0, -400), comme à l’image 1. Le lacet de la tête tourne d’un quart de tour vers la gauche, si bien que le panneau passe de VU à HORS. Le panneau se comporte comme un objet sur une ceinture. Il reste à sa place quand on regarde ailleurs et redevient visible quand on se tourne vers lui.
+
+La tête : Le panneau est VU aux quatre images parce que sa position relative à la tête reste (300, -1000) dans le repère du regard. Tourner vers le panneau le fait tourner aussi. Il garde le même écart par rapport au centre de la vue, ce qui empêche le visiteur de le centrer naturellement.

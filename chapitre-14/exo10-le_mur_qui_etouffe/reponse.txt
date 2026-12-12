@@ -1,0 +1,5 @@
+Un rayon : Entre les positions 3 et 4, le rayon central passe du mur à l’ouverture. Le volume saute de 300 à 1000 et la coupure du filtre de 100 à 1000 millièmes. On entend une source qui devient d’un coup aussi forte et nette qu’en terrain libre, alors qu’un léger déplacement près d’une ouverture modifie progressivement la part du son qui passe.
+
+La porte ouverte : À la position 3, le rayon central rencontre le mur vers x = -50 cm. Les deux autres le traversent vers x = -30 cm et x = -38,9 cm, dans l’ouverture comprise entre -40 et 40 cm. Un seul rayon sur trois est donc bloqué, ce qui laisse un volume de 767 millièmes et une fréquence de coupure à 700 millièmes de sa valeur initiale.
+
+Loin ou caché : Une baisse de volume seule peut donner l’impression que la source s’éloigne. En abaissant aussi la fréquence de coupure du passe-bas, on atténue davantage les aigus et on donne au son le caractère étouffé d’une source cachée par un obstacle.
