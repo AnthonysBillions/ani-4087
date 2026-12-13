@@ -1,0 +1,20 @@
+from os import environ
+from Jenga import *
+
+with workspace("EssaisFenetre", location="."):
+    configurations(["Debug", "Release"])
+    architecture("x86_64")
+    loadkit(environ.get("RIHEN_R3D", "R3D"))
+    with project("Fenetre"):
+        consoleapp()
+        language("C++")
+        cppdialect("C++17")
+        files(["fenetre.cpp"])
+        user3d()
+
+    with project("FenetreNue"):
+        windowedapp()
+        language("C++")
+        cppdialect("C++17")
+        files(["nue.cpp"])
+        user3d()
