@@ -1,0 +1,21 @@
+serie programme
+image 31 : dt = 6.790 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 32 : dt = 6.422 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 33 : dt = 6.952 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 34 : dt = 6.367 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 35 : dt = 6.622 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 36 : dt = 6.646 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 37 : dt = 6.490 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 38 : dt = 6.742 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 39 : dt = 6.850 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 40 : dt = 6.650 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 41 : dt = 7.239 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 42 : dt = 6.519 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 43 : dt = 6.348 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 44 : dt = 6.943 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 45 : dt = 6.837 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 46 : dt = 6.952 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 47 : dt = 6.963 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 48 : dt = 6.996 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 49 : dt = 6.846 ms, vitesse = (0.000, 30.000, 0.000) deg/s
+image 50 : dt = 7.183 ms, vitesse = (0.000, 30.000, 0.000) deg/s

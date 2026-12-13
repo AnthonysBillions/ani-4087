@@ -1,0 +1,4 @@
+rapide (90 deg en 400 ms) : vitesse 0.2282 deg (max 0.5318), acceleration 0.1236 deg (max 0.3980)
+lent (45 deg en 1200 ms) : vitesse 0.0164 deg (max 0.0297), acceleration 0.0084 deg (max 0.0223)
+demi-tour (180 deg en 220 ms) : vitesse 1.1839 deg (max 3.4595), acceleration 0.6873 deg (max 2.5773)
+arret (70 deg en 420 ms) : vitesse 0.1052 deg (max 2.3148), acceleration 0.1326 deg (max 2.3148)

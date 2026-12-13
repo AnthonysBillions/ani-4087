@@ -1,0 +1,24 @@
+maintenant = 253.823 ms, predit = 267.712 ms, ecart = 13.889 ms
+maintenant = 261.402 ms, predit = 275.291 ms, ecart = 13.889 ms
+maintenant = 268.732 ms, predit = 282.620 ms, ecart = 13.889 ms
+maintenant = 276.978 ms, predit = 290.867 ms, ecart = 13.889 ms
+maintenant = 284.486 ms, predit = 298.375 ms, ecart = 13.889 ms
+maintenant = 291.363 ms, predit = 305.251 ms, ecart = 13.889 ms
+maintenant = 300.606 ms, predit = 314.495 ms, ecart = 13.889 ms
+maintenant = 308.293 ms, predit = 322.181 ms, ecart = 13.889 ms
+maintenant = 315.228 ms, predit = 329.117 ms, ecart = 13.889 ms
+maintenant = 323.667 ms, predit = 337.556 ms, ecart = 13.889 ms
+maintenant = 330.189 ms, predit = 344.078 ms, ecart = 13.889 ms
+maintenant = 338.665 ms, predit = 352.554 ms, ecart = 13.889 ms
+maintenant = 350.555 ms, predit = 364.444 ms, ecart = 13.889 ms
+maintenant = 360.804 ms, predit = 374.692 ms, ecart = 13.889 ms
+maintenant = 372.974 ms, predit = 386.863 ms, ecart = 13.889 ms
+maintenant = 384.946 ms, predit = 398.835 ms, ecart = 13.889 ms
+maintenant = 395.192 ms, predit = 409.081 ms, ecart = 13.889 ms
+maintenant = 406.590 ms, predit = 420.479 ms, ecart = 13.889 ms
+maintenant = 417.784 ms, predit = 431.672 ms, ecart = 13.889 ms
+maintenant = 426.965 ms, predit = 440.854 ms, ecart = 13.889 ms
+hz = 72, periode = 13.889 ms, reel - predit = -6.466 ms
+hz = 60, periode = 16.667 ms, reel - predit = -9.550 ms
+hz = 90, periode = 11.111 ms, reel - predit = -4.167 ms
+hz = 120, periode = 8.333 ms, reel - predit = -1.247 ms

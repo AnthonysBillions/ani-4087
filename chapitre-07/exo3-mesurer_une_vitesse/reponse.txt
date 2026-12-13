@@ -1,0 +1,5 @@
+La série programmée : Les vingt mesures du tour à 30 degrés par seconde donnent (0,000 ; 30,000 ; 0,000) degré par seconde à trois décimales, malgré des intervalles variables entre images.
+
+La série à la souris : Le mode souris accumule les NkMouseRawEvent et vide la somme une fois par image. La série manuelle reste à enregistrer.
+
+D'où vient le bruit : Un mouvement manuel n’est pas parfaitement uniforme. La souris fournit des deltas discrets. Quand plusieurs événements arrivent dans une image ou passent à l’image suivante, le rapport delta/durée peut changer. La série programmée isole la mesure de vitesse de cet apport.

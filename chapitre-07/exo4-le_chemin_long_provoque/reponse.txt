@@ -1,0 +1,7 @@
+L'image fautive : image 973, quand delta.w devient négatif. Le mouvement programmé reste régulier.
+
+Le rapport : 25900.000 / 19.999 = 1295.1 en valeur absolue.
+
+Pourquoi à ce lacet : La conversion matrice vers quaternion change le signe de la représentation. Les deux signes codent la même pose, mais le produit relatif est dans l’autre hémisphère. Le test force son angle le plus court.
+
+Ce qu'aurait vu le casque : La prédiction applique une rotation énorme en une image, alors que le mouvement réel pendant une période est d’environ 0,28 degré.

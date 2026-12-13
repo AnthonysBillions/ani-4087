@@ -1,0 +1,5 @@
+Mes deux gestes : J’ai choisi 45 degrés en 1,2 seconde et 180 degrés en 220 ms. Ils encadrent le quart de tour de 400 ms avec deux rythmes distincts.
+
+Où elle aide le moins : Le geste demi-tour donne le plus petit rapport sans/avec, 5.252.
+
+Pourquoi là : La vitesse estimée est celle du dernier intervalle. Un changement rapide de vitesse rend cette estimation moins valable à l’affichage.

@@ -1,0 +1,2 @@
+avec prediction : moyenne 0.0370 deg, max 0.2660 deg, sur 1000 images
+sans prediction : moyenne 0.2196 deg, max 0.4743 deg, sur 1000 images

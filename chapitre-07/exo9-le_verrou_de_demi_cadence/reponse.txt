@@ -1,0 +1,5 @@
+Les deux écarts types : Je mesure 1.032 ms sans verrou et 1.877 ms avec verrou, sur la même salle alourdie et 1 000 intervalles par série. La moyenne sans verrou vaut 7.260 ms pour une période d’écran de 6,944 ms.
+
+Ce que coûte le verrou : Le débit moyen passe d’environ 137.7 à 66.0 images/s. La cible de deux périodes sur cet écran est 72 images/s.
+
+La décision du moteur : Dans cette passe sur le PC, le verrou allonge l’intervalle moyen et son écart type augmente. Un rythme de demi-cadence peut néanmoins aider un compositeur VR à travailler sur des intervalles réguliers. Ce banc mesure la cadence de MaSalle sur un écran, sans mesure de reprojection au casque.

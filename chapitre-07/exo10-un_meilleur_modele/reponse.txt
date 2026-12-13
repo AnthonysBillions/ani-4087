@@ -1,0 +1,5 @@
+Où il gagne : Le geste lent donne vitesse 0.0164 deg (max 0.0297), acceleration 0.0084 deg (max 0.0223). L’accélération est régulière sur de nombreux échantillons.
+
+Où il perd : L’arrêt net donne vitesse 0.1052 deg (max 2.3148), acceleration 0.1326 deg (max 2.3148). L’accélération augmente l’erreur moyenne à l’arrêt, pour le même maximum.
+
+Pourquoi là : Trois échantillons permettent de suivre une variation graduelle de vitesse. Autour de l’arrêt, la différence seconde mélange des intervalles avant et après la rupture, ce qui peut prévoir une rotation après l’arrêt.

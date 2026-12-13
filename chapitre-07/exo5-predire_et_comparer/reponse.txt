@@ -1,0 +1,5 @@
+Le gain : Avec un mouvement programmé à 30 degrés par seconde, le rapport des moyennes sans/avec vaut 5.94. La mesure est issue du programme sur 1 000 images. L’essai manuel à la souris reste à effectuer.
+
+D'où vient l'erreur qui reste : L’horizon vaut une période fixe de l’écran à 144 Hz, alors que les durées réelles fluctuent. La souris ajouterait des changements de vitesse et des événements irréguliers.
+
+Le facteur dix : Le rapport 5.94 concerne cette rotation à vitesse constante. Ce relevé seul ne permet pas de conclure sur l’affirmation pour des gestes de souris usuels.

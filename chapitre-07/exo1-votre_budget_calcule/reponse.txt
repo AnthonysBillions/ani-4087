@@ -1,0 +1,5 @@
+La fréquence de mon écran : Windows indique 144 Hz sur l’adaptateur qui pilote l’écran. La période de 6,944 ms concorde avec la médiane mesurée à l’écran.
+
+La cadence que je tiens : ecran : moyenne 7.045 ms, mediane 6.939 ms, max 20.880 ms. sans attente : moyenne 6.608 ms, mediane 6.427 ms, max 11.775 ms. Les moyennes restent sous les budgets de 72, 90 et 120 Hz dans cet essai Vulkan. Pour garantir chaque image, le maximum ne tient que le budget de 72 Hz dans la mesure sans attente.
+
+Ce que dit le maximum : L’intervalle maximal avec attente dépasse le budget de 72 Hz, malgré une moyenne inférieure à celui de 120 Hz. Une moyenne peut masquer un saut ponctuel.

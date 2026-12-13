@@ -1,0 +1,5 @@
+budget 72 Hz : 13.889 ms
+budget 90 Hz : 11.111 ms
+budget 120 Hz : 8.333 ms
+ecran : moyenne 7.045 ms, mediane 6.939 ms, max 20.880 ms
+sans attente : moyenne 6.608 ms, mediane 6.427 ms, max 11.775 ms

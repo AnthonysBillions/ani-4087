@@ -1,0 +1,5 @@
+Le nombre qui compte : Le nombre de dépassements du budget de 90 Hz vaut 210 avec attente et 132 en mode MAILBOX. Une image trop longue peut obliger le casque à réafficher ou reprojecter l’image précédente.
+
+Pourquoi pas la moyenne : ecran : 7950 images, moyenne 7.548 ms, ecart type 1.488 ms, max 25.896 ms, hors budget 210. sans attente : 8416 images, moyenne 7.130 ms, ecart type 1.414 ms, max 37.840 ms, hors budget 132. Le mode sans attente a moins de dépassements, mais son maximum est plus élevé sur cette minute. Une moyenne ne décrit pas un pic.
+
+Ce que l'écran change : Avec la synchronisation, une image est contrainte par les opportunités d’affichage. MAILBOX laisse produire une nouvelle image en remplaçant une image en attente. Pour ce relevé Vulkan, les deux modes utilisent les mêmes dimensions et la même salle.

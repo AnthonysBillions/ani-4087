@@ -1,0 +1,5 @@
+Ce qui est stable : Dans les vingt lignes à 72 Hz, l’écart entre l’instant prédit et le présent vaut constamment 13,889 ms. Le temps réel observé entre deux débuts d’image varie et sa moyenne reste plus petite que la période choisie ici.
+
+Un divisé par la cadence : 1000 divisé par 60, 72, 90 et 120 vaut respectivement 16,667, 13,889, 11,111 et 8,333 ms. Le programme mesure l’écart par rapport à la prédiction conservée de l’image précédente.
+
+La période de mon écran : Windows affiche 144 Hz, soit environ 6,944 ms, en dehors de ces quatre cadences de simulation. À 72 Hz, le début d’image réel arrive en moyenne 6.466 ms plus tôt que l’instant prédit.

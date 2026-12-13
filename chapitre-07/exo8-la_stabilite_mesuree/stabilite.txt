@@ -1,0 +1,2 @@
+ecran : 7950 images, moyenne 7.548 ms, ecart type 1.488 ms, max 25.896 ms, hors budget 210
+sans attente : 8416 images, moyenne 7.130 ms, ecart type 1.414 ms, max 37.840 ms, hors budget 132

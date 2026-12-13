@@ -1,0 +1,3 @@
+copies de la salle : 160
+sans verrou : moyenne 7.260 ms, ecart type 1.032 ms, max 12.457 ms
+avec verrou : moyenne 15.163 ms, ecart type 1.877 ms, max 45.645 ms

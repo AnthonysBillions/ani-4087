@@ -1,0 +1,5 @@
+Où elle cesse de rattraper : Je vérifie si la moyenne avec prédiction rejoint ou dépasse la moyenne sans prédiction à la même latence. Aucun croisement n'apparaît jusqu'à 80 ms. À 80 ms, la quantification de l’historique et la période supplémentaire portent l’horizon près de la borne de 100 ms.
+
+L'horizon sans borne : sans borne : echantillon a 1.194 s, horizon 888.889 ms, predit -4.471 deg, vrai 90.000 deg L’historique de 64 poses ne couvre pas une seconde complète. Le délai demandé ramène donc à sa pose la plus ancienne et l’affichage ajoute une période.
+
+Ce que verrait le casque : avec borne : echantillon a 1.194 s, horizon 100.000 ms, predit 78.192 deg, vrai 90.000 deg Sans borne, on prolonge la vitesse du milieu du geste après son arrêt. L’image risque un grand écart angulaire même si la tête réelle est déjà immobile.
