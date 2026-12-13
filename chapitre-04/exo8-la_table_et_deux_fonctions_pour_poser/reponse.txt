@@ -1,0 +1,5 @@
+Lignes avant les fonctions : Neuf appels de placement, un pour le plateau, quatre pour les pieds et quatre pour les objets de la scène de l'exemple, si on écrit leur placement séparément.
+
+Lignes apres : Le même prototype appelle une fois l'affichage du plateau, utilise deux lignes imbriquées pour parcourir les signes et une ligne de placement des pieds, puis deux lignes pour calculer et afficher chaque objet. Le compteur compare les lignes de placement du corps utiles à ces neuf instances, en excluant les déclarations de données et la lecture.
+
+L'erreur que la fonction m'evite : PoserSurTable ajoute la moitié de la hauteur au-dessus, et PoserAuSol fixe ce dessus à zéro. Le plateau reste un cas distinct car H désigne le dessus du plateau, donc sa hauteur de centre vaut H moins la moitié de son épaisseur.

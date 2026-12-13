@@ -1,0 +1,5 @@
+Mes deux medianes : Sur la salle de l’étape 5, sur ce PC en DirectX 11, dix démarrages avec ALL donnent 1190.5 ms et dix démarrages avec RENDER3D | SHADOW donnent 865.0 ms. Le chronomètre part avant la fenêtre et s’arrête après l’initialisation du renderer de la salle. Le renderer d’écran reste le même.
+
+L'ecart est-il significatif : La médiane baisse de 325.5 ms avec RENDER3D | SHADOW. Les séries vont de 917 à 2553 ms et de 785 à 1575 ms, elles se recouvrent. Cette expérience établit une différence de médianes sur cette passe sans mesurer sa reproductibilité sur d’autres machines ou en alternant les configurations.
+
+Pourquoi la mediane et pas la moyenne : Le premier lancement ALL dure 2553 ms. Tant qu’il reste parmi les cinq plus longs, allonger encore ce seul essai ne change pas la médiane. La moyenne augmenterait en revanche.

@@ -1,0 +1,5 @@
+Ce que la direction change : Avec la direction plus oblique (-0,9 ; -0,3 ; -0,2), le mur gauche prend plus de lumière que le sol. Les faces de la fenêtre et du mur se distinguent de celles du fond. Le calcul pour le soleil de profil donne le plus de lumière à GAUCHE.
+
+Ce que l'intensite change : Avec la direction de référence et une intensité doublée, le sol et le mur du fond se rapprochent du blanc. La porte se détache encore, mais le raccord sol-mur est moins lisible. Le calcul multiplie la contribution directe sans changer l'ambiante.
+
+Ce que l'ombre change : Avec la direction et l’intensité de référence, activer castShadow réduit la lumière directe dans la salle fermée. Sur la capture, la fenêtre et le sol sont plus sombres. Le calcul par normales ne tient pas compte du toit qui peut masquer le soleil. Il faut distinguer le contraste de l’orientation et l’occultation.
