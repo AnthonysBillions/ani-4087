@@ -1,0 +1,5 @@
+La distance : Les deux points sont à environ 158 mm. La séparation vaut racine carrée de (50² + 150²) mm. La sélection des objets peut donc changer quand on substitue la visée à la paume.
+
+L'angle : L'angle entre les directions avant vaut 0 degré dans ce simulateur, car les deux poses reprennent la même orientation de tête. Une manette réelle peut définir des orientations différentes pour la prise en main et le rayon de visée.
+
+Pour pointer : Je prends l'origine et la rotation de la visée. Pour conserver un objet là où la main le prend, je calcule plutôt l'attache à partir de la paume.

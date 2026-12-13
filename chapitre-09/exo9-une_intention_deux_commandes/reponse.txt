@@ -1,0 +1,5 @@
+Ce qui change : Le runtime fournit des liaisons adaptées au profil d'interaction de la manette. Le jeu d'actions et le calcul des fronts d'appui restent identiques.
+
+Aucun nom de bouton : La boucle recherche l'usage dans la table puis compare sa commande avec l'ensemble des commandes tenues. Elle traite un front de la même façon quelle que soit la chaîne lue.
+
+L'action inactive : saisir_g est absente dans les deux tables de l'exemple. Elle est annoncée inactive et ne devient jamais appuyée, même si une commande sans lien est tenue.

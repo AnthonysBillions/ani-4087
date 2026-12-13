@@ -1,0 +1,5 @@
+Décalage ou tête : Le mouvement de l'action MOVE s'ajoute au décalage horizontal du joueur. Le lacet de la tête sert à calculer l'avant et la droite.
+
+Ce que la tête casserait : Écrire dans la pose du suivi injecterait le déplacement artificiel dans les différences de poses. L'extrapolation pourrait alors prolonger un mouvement que la tête n'a pas fait.
+
+Les diagonales : Dès que les deux axes valent ±1, le pas a une norme de v × √2, soit environ 41,4 % de plus. On ramène le vecteur du manche à une norme maximale de 1 avant de l'appliquer.
