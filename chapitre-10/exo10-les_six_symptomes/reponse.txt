@@ -1,0 +1,5 @@
+Ce que le simulateur dit : Il signale une fin qu'on omet et une chaîne d'œil manquante. Les cas 2 à 4 donnent DIT.
+
+Ce qu'il tait : Les cas 5 et 6 donnent MUET. L'instant courant peut faire trembler l'image, et une pose relue ou un espace erroné peuvent la faire apparaître de travers ou décalée.
+
+Plus sévère : Le simulateur doit détecter une incohérence entre l'instant de localisation, la pose du rendu et l'espace de la couche avant un essai au casque. Par exemple, le cas 6 devrait signaler la pose et l'espace, même si l'affichage de bureau semble normal.

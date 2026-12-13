@@ -1,0 +1,5 @@
+Négligeable : Sur cinq images, la moyenne vaut 5 mm et 770 millièmes de degré. L'image 3 atteint 2,2 degrés, donc la moyenne seule masque un écart visible.
+
+Seuil : Pour dépasser 1 degré en 11 ms, il faut v × 0,011 > 1, soit v > 90,91 degrés/s.
+
+Ce que corrige le compositeur : La reprojection ajuste l'image entre la pose exacte utilisée pour dessiner et la pose prévue à l'affichage. Elle a besoin de la pose du rendu pour calculer le bon écart. Une rotation ne reconstitue pas les surfaces masquées qu'une translation révèle.

@@ -1,0 +1,5 @@
+Le chemin fautif : Dans la version SANS, le C de la troisième image saute End. À l'image suivante, la trame précédente est encore ouverte et Wait et Begin sont refusés.
+
+Pourquoi le destructeur : La garde vit dans la portée d'une image. Sortir de cette portée par continue détruit la garde et clôture la trame. L'appel n'est armé que si Begin a réussi.
+
+Le return : Il quitte la boucle entière. Le destructeur s'exécute aussi dans ce cas et ferme la dernière trame dans la version AVEC.
