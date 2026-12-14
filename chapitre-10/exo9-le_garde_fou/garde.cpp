@@ -36,6 +36,10 @@ struct GardeTrame {
     Session &session;
     bool actif;
 
+    GardeTrame(Session& s, bool commencee) : session(s), actif(commencee) {}
+    GardeTrame(const GardeTrame&) = delete;
+    GardeTrame& operator=(const GardeTrame&) = delete;
+
     ~GardeTrame() {
         if (actif) {
             session.End();
