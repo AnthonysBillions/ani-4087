@@ -1,0 +1,5 @@
+Avec la borne : À 50 ms, le dernier paquet place la tête à 60 mm. Elle avance encore jusqu'à 180 mm à 150 ms, puis se fige à cet endroit. Elle reste visible jusqu'à 1 050 ms inclus et disparaît au premier affichage suivant, à 1 100 ms. À 2 000 ms, elle est toujours absente.
+
+Sans la borne : La tête poursuit son mouvement à 1,2 millimètre par milliseconde. Elle atteint le mur à environ 1 667 ms et apparaît hors de la salle pour la première fois à 1 700 ms dans le relevé. À 2 000 ms, sa position affichée est de 2 400 mm.
+
+Plausible : Une tête immobile peut correspondre à une personne qui s'est arrêtée. Un déplacement prolongé après la perte des paquets peut la faire passer à travers un mur. Le retrait après un silence prolongé signale que sa présence ne peut plus être confirmée.

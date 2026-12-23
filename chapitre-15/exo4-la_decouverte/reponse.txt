@@ -1,0 +1,5 @@
+Le silence : Une machine débranchée peut cesser d'émettre sans annoncer son départ. Le client prend donc la dernière balise comme preuve de présence et retire l'hôte quand le silence dépasse le délai fixé.
+
+Le délai : B02 émet pour la dernière fois à 1 400 ms. Il figure encore dans la liste à 4 400 ms, car son âge est exactement de 3 000 ms. Au prochain événement, à 4 500 ms, il disparaît. Le délai observé est donc de 3 100 ms.
+
+Le diagnostic : J'essaie d'abord de rejoindre directement un hôte par son adresse et son port de jeu connus. Si la connexion fonctionne, je vérifie le chemin des balises de découverte, dont la diffusion sur le réseau local et le port de découverte. Si elle échoue aussi, je contrôle la connectivité et le pare-feu avant de modifier le code.

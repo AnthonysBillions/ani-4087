@@ -1,0 +1,5 @@
+La course : Les deux personnes envoient leur demande à 0 ms. La personne 1 obtient l'objet, car sa demande arrive à 5 ms. Celle de la personne 2 arrive à 30 ms et trouve l'objet déjà pris.
+
+L'arbitre : Sans arbitre, les deux clients pourraient croire chacun que l'objet est libre, s'en déclarer propriétaires et envoyer des positions contradictoires. La décision de l'hôte leur donne un propriétaire commun.
+
+L'injustice : Le lâcher de la personne 2 arrive chez l'hôte à 230 ms. Le nouveau PRENDRE de la personne 1 lui parvient à 205 ms, alors que l'objet appartient encore à la personne 2 selon l'hôte. La demande suivante de la personne 1 arrive à 245 ms et est accordée.
