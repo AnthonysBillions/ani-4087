@@ -1,0 +1,5 @@
+La taille nulle : J’ignore l’élément et j’indique TAILLE. Le charger rendrait le mur invisible ou inutilisable. Le numéro de ligne permet de corriger le fichier sans perdre les autres objets.
+
+L'orientation : J’ignore une orientation presque nulle, qui ne donne aucune rotation exploitable. Si le quaternion est assez long mais éloigné de la longueur 1, je le normalise et j’affiche les quatre composantes corrigées. Le chargement conserve ainsi la rotation voulue et rend la correction visible.
+
+La ligne tronquée : J’ignore l’élément incomplet et j’indique TRONQUEE. Inventer la coordonnée manquante risquerait de déplacer ou déformer un objet. Un en-tête mal formé fait exception : je refuse alors le fichier entier et je conserve le lieu précédent.

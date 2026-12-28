@@ -1,0 +1,7 @@
+Date de création : [date réelle de création de la clé de signature définitive]
+
+Empreinte : [empreinte SHA-256 du certificat public associé à la clé de signature]
+
+Les trois copies : [trois emplacements effectivement utilisés, dont un sur un support hors de la machine de travail]. Dans l’exemple, les deux fichiers sous C:/Users/moi/cles ne comptent que pour un endroit, et la copie sous D:/cours/MaSalle doit sortir du dépôt.
+
+Le mot de passe : [nom du gestionnaire ou emplacement effectivement utilisé, distinct des dossiers de la clé]. La fiche contient uniquement cet emplacement.
